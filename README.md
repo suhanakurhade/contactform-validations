@@ -1,6 +1,6 @@
 # Contact Form with JavaScript Validation
 
-This project is part of Web Development Internship Task 6.
+This project is part of Web Development.
 
 ## Features
 - HTML form (Name, Email, Message)
